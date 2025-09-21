@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(pnpm run check:*)",
+      "Bash(pnpm run:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(\"src-tauri/target/release/verge-mihomo.exe\" --version)",
+      "Bash(\"src-tauri/target/release/verge-mihomo.exe\" -v)",
+      "Bash(\"src-tauri/target/release/verge-mihomo.exe\" -t -f config.yaml)",
+      "Bash(tasklist:*)",
+      "Bash(curl:*)",
+      "Bash(\"src-tauri/target/release/verge-mihomo.exe\" -f config.yaml)",
+      "Bash(\"src-tauri/target/release/resources/install-service.exe\")",
+      "Bash(src-tauri/target/release/resources/clash-verge-service.exe)",
+      "Bash(timeout:*)",
+      "Bash(cargo check:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
